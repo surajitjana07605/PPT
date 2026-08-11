@@ -1,0 +1,13 @@
+class Solution:
+    def getMinMax(self, arr):
+        return [min(arr), max(arr)]
+
+
+# User input
+arr = list(map(int, input("Enter array elements: ").split()))
+
+obj = Solution()
+result = obj.getMinMax(arr)
+
+print("Minimum =", result[0])
+print("Maximum =", result[1])
